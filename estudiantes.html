@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>estudiantes y años</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+
+</head>
+<body>
+    <header>
+        <h1>Listado de estudiantes</h1>
+        <p>Listado de estudiantes de cada curso</p>
+    </header>
+
+    <nav>
+        <a href="{{url_for('inicio')}}">Inicio</a>
+        <a href="#">Contacto</a>
+    </nav>
+
+    <main>
+        </section>
+
+        <section class="tarjetas">
+
+        <div class="card">
+             <h3> PRIMERO</h3>
+             <a href="{{url_for('primer_año')}}"><button> Ver listado</button></a> 
+            </div>
+
+        <div class="card">
+              <h3> SEGUNDO</h3>
+              <a href="{{url_for('segundo_año')}}"><button> Ver listado</button></a> 
+        </div>
+
+        <div class="card">
+             <h3> TERCERO</h3>
+             <a href="{{url_for('tercer_año')}}"><button> Ver listado</button></a> 
+        </div>
+
+         <div class="card">
+             <h3> CUARTO</h3>
+             <a href="{{url_for('cuarto_año')}}"><button> Ver listado</button></a> 
+          </div>
+        </section>
+    </main>
+</body>

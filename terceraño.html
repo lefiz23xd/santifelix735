@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administración de Docentes</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Listado De Estudiantes De Tercer año</h1>
+    </header>
+
+   <nav class="mb-4">
+        <a href="{{url_for('inicio')}}" class="me-3">Inicio</a>
+        <a href="{{url_for('contacto')}}">Contacto</a>
+    </nav>
+
+    <section class="estudiantes">
+
+    <h2>Lista de Estudiantes</h2>
+
+    <div class="lista">
+
+        <div class="estudiante">
+            <input type="checkbox"> En tutoria
+
+            <span class="separador"></span>
+
+            <span class="nombre">morena Pérez</span>
+
+<div class="acciones">
+
+    <input type="radio" name="asistencia" id="presente">
+    <label for="presente" class="presente"></label>
+
+    <input type="radio" name="asistencia" id="tarde">
+    <label for="tarde" class="tarde"></label>
+
+    <input type="radio" name="asistencia" id="ausente">
+    <label for="ausente" class="ausente"></label>
+
+</div>
+        </div>
+
+        <div class="estudiante">
+            <input type="checkbox"> En tutoria
+
+            <span class="separador"></span>
+
+            <span class="nombre">abdul niga</span>
+
+            <div class="acciones">
+
+    <input type="radio" name="asistencia" id="presente">
+    <label for="presente" class="presente"></label>
+
+    <input type="radio" name="asistencia" id="tarde">
+    <label for="tarde" class="tarde"></label>
+
+    <input type="radio" name="asistencia" id="ausente">
+    <label for="ausente" class="ausente"></label>
+
+</div>
+        </div>
+
+        <div class="estudiante">
+            <input type="checkbox"> En tutoria
+
+            <span class="separador"></span>
+
+            <span class="nombre">lourdes acuña</span>
+
+           <div class="acciones">
+
+    <input type="radio" name="asistencia" id="presente">
+    <label for="presente" class="presente"></label>
+
+    <input type="radio" name="asistencia" id="tarde">
+    <label for="tarde" class="tarde"></label>
+
+    <input type="radio" name="asistencia" id="ausente">
+    <label for="ausente" class="ausente"></label>
+
+</div>
+        </div>
+
+        <div class="estudiante">
+            <input type="checkbox">En tutoria
+
+            <span class="separador"></span>
+
+            <span class="nombre">sasha Martínez</span>
+
+            <div class="acciones">
+
+    <input type="radio" name="asistencia" id="presente">
+    <label for="presente" class="presente"></label>
+
+    <input type="radio" name="asistencia" id="tarde">
+    <label for="tarde" class="tarde"></label>
+
+    <input type="radio" name="asistencia" id="ausente">
+    <label for="ausente" class="ausente"></label>
+
+</div>
+    
+</section>
+
+</body>
+</html>

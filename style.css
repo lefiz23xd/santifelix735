@@ -1,0 +1,1114 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#2b2a2a;
+}
+
+header{
+    background:#382bb0;
+    color:white;
+    text-align:center;
+    padding:35px;
+}
+
+header p{
+    margin-top:10px;
+}
+
+nav{
+    background:#1f268c;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#3dd6c2;
+}
+
+main{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.bienvenida{
+    text-align:center;
+    margin:40px 0;
+}
+
+.bienvenida h2{
+    color:#2b6cb0;
+    margin-bottom:15px;
+}
+
+.tarjetas{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+    margin-bottom:50px;
+}
+
+.card{
+    background:white;
+    width:300px;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,.15);
+    text-align:center;
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#2b6cb0;
+}
+
+.card p{
+    margin-bottom:20px;
+}
+
+.card button{
+    background:#2b6cb0;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.card button:hover{
+    background:#1f4f8c;
+}
+
+.formulario{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(48, 46, 46, 0.15);
+    margin-bottom:50px;
+}
+
+.formulario h2{
+    text-align:center;
+    color:#2b6cb0;
+    margin-bottom:25px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+label{
+    margin-top:15px;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+input,
+select{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+form button{
+    margin-top:25px;
+    background:#2b6cb0;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+form button:hover{
+    background:#1f4f8c;
+}
+
+footer{
+    background:#1f4f8c;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        align-items:center;
+        gap:15px;
+    }
+
+    .tarjetas{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .card{
+        width:90%;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+.tabla-contenedor {
+    max-width: 95%; 
+    margin: 0 auto;
+}
+
+.celda-texto {
+    width: 100%; 
+    height: 70px;
+    resize: none; /* Bloquea el redimensionado manual para mantener la tabla pareja */
+    border: 1px solid #ffffff;
+    border-radius: 4px; color: rgb(97, 6, 85);
+    padding: 5px;
+    font-size: 0.85rem;
+    box-sizing: border-box; 
+}
+
+.panel-solicitudes {
+    max-width: 600px; 
+    width: 100%; 
+}
+
+
+
+
+
+
+
+
+/* css de subpagina profesores */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+}
+
+
+
+header {
+    background-color: #4b8ed8;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+
+
+.formulario {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.formulario h2 {
+    margin-bottom: 20px;
+    color: #315f91;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label {
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.campo input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+form button {
+    grid-column: 1 / 3;
+    background-color: #4b8ed8;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #315f91;
+}
+
+
+
+.lista-docentes {
+    background-color: white;
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.lista-docentes h2 {
+    color: #315f91;
+    margin-bottom: 20px;
+}
+
+
+
+.tabla-contenedor {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #4b8ed8;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background-color: #f1f5fa;
+}
+
+
+.editar {
+    background-color: #f0ad4e;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.eliminar {
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.editar:hover {
+    background-color: #d99432;
+}
+
+.eliminar:hover {
+    background-color: #c9302c;
+}
+
+
+
+@media (max-width: 700px) {
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    form button {
+        grid-column: 1;
+    }
+
+    th,
+    td {
+        font-size: 14px;
+    }
+
+    .formulario,
+    .lista-docentes {
+        width: 95%;
+    }
+}
+
+
+
+
+
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    padding: 16px 3.4%;
+}
+
+/* Encabezado */
+header {
+    background-color: #4a8fd3;
+    color: white;
+    text-align: center;
+    padding: 32px 20px 48px;
+}
+
+header h1 {
+    font-size: 40px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Barra de navegación */
+nav {
+    background-color: #252d8c;
+    margin-top: 24px;
+    padding: 17px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 20px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+.estudiantes {
+    background-color: white;
+    margin-top: 30px;
+    padding: 25px;
+}
+
+.estudiantes h2 {
+    color: #252d8c;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.lista {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.estudiante {
+    display: flex;
+    align-items: center;
+    background-color: #f4f6f9;
+    padding: 12px;
+    border-left: 5px solid #4a8fd3;
+}
+
+/* Botón T */
+.boton-t {
+    width: 40px;
+    height: 40px;
+    background-color: #252d8c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+
+/* Línea que separa el botón del nombre */
+.separador {
+    height: 40px;
+    width: 1px;
+    background-color: #ccc;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+/* Nombre */
+.nombre {
+    font-size: 18px;
+    color: #ffffff;
+    flex: 1;
+}
+
+/* Botones de la derecha */
+.acciones {
+    display: flex;
+    gap: 8px;
+}
+
+.acciones button {
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Oculta los botones originales */
+.acciones input {
+    display: none;
+}
+
+/* Forma de los botones */
+.acciones label {
+    width: 30px;
+    height: 30px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    display: inline-block;
+    cursor: pointer;
+}
+
+/* Al pasar el mouse */
+.presente:hover {
+    background-color: #55d880;
+}
+
+.tarde:hover {
+    background-color: #ffae00;
+}
+
+.ausente:hover {
+    background-color: #ff0000;
+}
+
+/* Cuando se hace clic */
+#presente:checked + .presente {
+    background-color: #55d880;
+}
+
+#tarde:checked + .tarde {
+    background-color: #ffae00;
+}
+
+#ausente:checked + .ausente {
+    background-color: #ff0000;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+   CAPA VISUAL NEON
+   Negro + azul/celeste neón
+   ========================================================= */
+
+:root{
+    --neon-blue:#00b7ff;
+    --neon-cyan:#00f0ff;
+    --deep-blue:#06111f;
+    --panel:#081522;
+    --panel-2:#0b1d2e;
+    --white:#f5fbff;
+    --muted:#a9c5d8;
+}
+
+
+/* =========================
+   FONDO GENERAL
+   ========================= */
+
+body{
+    background:
+        radial-gradient(
+            circle at 50% -10%,
+            rgba(0, 191, 255, .18),
+            transparent 38%
+        ),
+        radial-gradient(
+            circle at 0% 45%,
+            rgba(0, 102, 255, .10),
+            transparent 32%
+        ),
+        #02070d;
+
+    color:var(--white);
+}
+
+
+/* =========================
+   ENCABEZADO
+   ========================= */
+
+header{
+    background:
+        linear-gradient(
+            180deg,
+            rgba(0, 183, 255, .14),
+            transparent 75%
+        ),
+        #03080e;
+
+    border-bottom:1px solid rgba(0, 240, 255, .35);
+
+    box-shadow:
+        0 0 18px rgba(0, 183, 255, .28),
+        inset 0 -1px 0 rgba(0, 240, 255, .12);
+
+    position:relative;
+    overflow:hidden;
+}
+
+
+header::after{
+    content:"";
+
+    position:absolute;
+
+    left:8%;
+    right:8%;
+    bottom:0;
+
+    height:2px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            var(--neon-cyan),
+            transparent
+        );
+
+    box-shadow:
+        0 0 14px var(--neon-cyan);
+}
+
+
+header h1{
+    text-shadow:
+        0 0 8px rgba(0, 240, 255, .75),
+        0 0 24px rgba(0, 183, 255, .35);
+}
+
+
+/* =========================
+   NAVEGACIÓN
+   ========================= */
+
+nav{
+    background:rgba(2, 8, 14, .96);
+
+    border-bottom:
+        1px solid rgba(0, 183, 255, .35);
+
+    box-shadow:
+        0 6px 25px rgba(0, 0, 0, .45);
+
+    backdrop-filter:blur(8px);
+}
+
+
+nav a{
+    color:#eafaff;
+
+    transition:.25s ease;
+
+    text-shadow:
+        0 0 7px rgba(0, 240, 255, .25);
+}
+
+
+nav a:hover{
+    color:var(--neon-cyan);
+
+    text-decoration:none;
+
+    text-shadow:
+        0 0 10px var(--neon-cyan);
+}
+
+
+/* =========================
+   BIENVENIDA
+   ========================= */
+
+.bienvenida{
+    position:relative;
+}
+
+
+.bienvenida h2{
+    color:var(--neon-cyan);
+
+    text-shadow:
+        0 0 12px rgba(0, 240, 255, .55);
+}
+
+
+.bienvenida p{
+    color:var(--muted);
+}
+
+
+/* =========================
+   TARJETAS
+   ========================= */
+
+.card{
+    background:
+        linear-gradient(
+            145deg,
+            rgba(8, 29, 46, .98),
+            rgba(3, 12, 21, .98)
+        );
+
+    color:var(--white);
+
+    border:
+        1px solid rgba(0, 183, 255, .42);
+
+    border-radius:14px;
+
+    box-shadow:
+        0 0 0 1px rgba(0, 183, 255, .05),
+        0 8px 30px rgba(0, 0, 0, .45),
+        0 0 18px rgba(0, 183, 255, .10);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        border-color .25s ease;
+}
+
+
+.card:hover{
+    transform:translateY(-5px);
+
+    border-color:var(--neon-cyan);
+
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, .55),
+        0 0 25px rgba(0, 240, 255, .25);
+}
+
+
+.card h3{
+    color:var(--neon-cyan);
+
+    text-shadow:
+        0 0 9px rgba(0, 240, 255, .45);
+}
+
+
+.card p{
+    color:#b8cedc;
+}
+
+
+/* =========================
+   BOTONES
+   ========================= */
+
+.card button,
+form button{
+
+    background:
+        linear-gradient(
+            135deg,
+            #008cff,
+            #00d9ff
+        );
+
+    color:#001018;
+
+    font-weight:bold;
+
+    border:
+        1px solid rgba(0, 240, 255, .8);
+
+    box-shadow:
+        0 0 10px rgba(0, 183, 255, .35),
+        inset 0 0 8px rgba(255,255,255,.12);
+
+    transition:.25s ease;
+}
+
+
+.card button:hover,
+form button:hover{
+
+    background:
+        linear-gradient(
+            135deg,
+            #00aaff,
+            #5af6ff
+        );
+
+    color:#001018;
+
+    box-shadow:
+        0 0 10px rgba(0, 240, 255, .55),
+        0 0 25px rgba(0, 183, 255, .35);
+
+    transform:translateY(-1px);
+}
+
+
+/* =========================
+   FORMULARIO
+   ========================= */
+
+.formulario{
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(8, 21, 34, .98),
+            rgba(2, 8, 14, .98)
+        );
+
+    color:var(--white);
+
+    border:
+        1px solid rgba(0, 183, 255, .35);
+
+    box-shadow:
+        0 10px 35px rgba(0,0,0,.5),
+        0 0 22px rgba(0,183,255,.10);
+}
+
+
+.formulario h2{
+
+    color:var(--neon-cyan);
+
+    text-shadow:
+        0 0 10px rgba(0,240,255,.45);
+}
+
+
+label{
+    color:#d9f3ff;
+}
+
+
+input,
+select,
+.campo input{
+
+    background:#020a12;
+
+    color:#eafaff;
+
+    border:
+        1px solid #17668b;
+
+    outline:none;
+
+    transition:.2s ease;
+}
+
+
+input::placeholder{
+    color:#6f91a4;
+}
+
+
+input:focus,
+select:focus,
+.campo input:focus{
+
+    border-color:var(--neon-cyan);
+
+    box-shadow:
+        0 0 0 2px rgba(0,240,255,.08),
+        0 0 14px rgba(0,183,255,.25);
+}
+
+
+/* =========================
+   LISTAS Y TABLAS
+   ========================= */
+
+.lista-docentes,
+.estudiantes{
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(8, 21, 34, .98),
+            rgba(2, 8, 14, .98)
+        );
+
+    color:var(--white);
+
+    border:
+        1px solid rgba(0,183,255,.32);
+
+    box-shadow:
+        0 10px 35px rgba(0,0,0,.45);
+}
+
+
+.lista-docentes h2,
+.estudiantes h2{
+
+    color:var(--neon-cyan);
+
+    text-shadow:
+        0 0 10px rgba(0,240,255,.4);
+}
+
+
+th{
+
+    background:
+        linear-gradient(
+            135deg,
+            #063b63,
+            #075d86
+        );
+
+    color:#e9fcff;
+
+    border-bottom:
+        1px solid var(--neon-cyan);
+
+    box-shadow:
+        inset 0 -1px 0 rgba(0,240,255,.25);
+}
+
+
+td{
+
+    color:#d9edf7;
+
+    border-bottom:
+        1px solid rgba(0,183,255,.15);
+}
+
+
+tr:hover{
+
+    background-color:
+        rgba(0,183,255,.07);
+}
+
+
+/* =========================
+   ESTUDIANTES
+   ========================= */
+
+.estudiante{
+
+    background:
+        rgba(5, 17, 28, .9);
+
+    color:#eafaff;
+
+    border-left:
+        5px solid var(--neon-blue);
+
+    box-shadow:
+        inset 0 0 18px rgba(0,183,255,.04);
+}
+
+
+.boton-t{
+
+    background:
+        linear-gradient(
+            135deg,
+            #006dcc,
+            #00d9ff
+        );
+
+    color:#001018;
+
+    box-shadow:
+        0 0 12px rgba(0,183,255,.3);
+}
+
+
+.separador{
+    background-color:#22506a;
+}
+
+
+.nombre{
+    color:#eafaff;
+}
+
+
+.acciones button{
+
+    background:#06131f;
+
+    color:#eafaff;
+
+    border:
+        1px solid #17668b;
+}
+
+
+.acciones label{
+
+    border-color:#1d6b8e;
+
+    background:#06131f;
+}
+
+
+/* =========================
+   ESTADOS
+   ========================= */
+
+.presente:hover,
+#presente:checked + .presente{
+
+    background:#21e6a8;
+
+    box-shadow:
+        0 0 12px rgba(33,230,168,.45);
+}
+
+
+.tarde:hover,
+#tarde:checked + .tarde{
+
+    background:#ffc400;
+
+    box-shadow:
+        0 0 12px rgba(255,196,0,.35);
+}
+
+
+.ausente:hover,
+#ausente:checked + .ausente{
+
+    background:#ff4d6d;
+
+    box-shadow:
+        0 0 12px rgba(255,77,109,.35);
+}
+
+
+/* =========================
+   FOOTER
+   ========================= */
+
+footer{
+
+    background:#02070d;
+
+    color:#9fdff0;
+
+    border-top:
+        1px solid rgba(0,183,255,.28);
+
+    box-shadow:
+        0 -8px 25px rgba(0,0,0,.35);
+}
+
+
+/* =========================
+   MÓVILES
+   ========================= */
+
+@media(max-width:768px){
+
+    nav{
+        background:#030a11;
+    }
+
+}

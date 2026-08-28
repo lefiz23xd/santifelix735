@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HACERCA DE NOSOTROS</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Administradores</h1>
+        <p>Felix montalban,   Luciano pavon,   Nicolas canovas</p>
+    </header>
+
+   <nav class="mb-4">
+        <a href="{{url_for('inicio')}}" class="me-3">Inicio</a>
+    </nav>
+
+    
+        <section class="bienvenida">
+            <h2>Bienvenido</h2>
+            <p>
+                Organizadores de la aplicacion
+                Felix Montalban (Beckend)
+                2Nicolas Canovas (Fronend)
+                Luciano Pavon (DataBase)
+            </p>
+        </section>

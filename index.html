@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organizador de Tutorías</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+
+</head>
+<body>
+    <header>
+        <h1>Organizador de Tutorías</h1>
+        <p>Gestiona tus clases de forma rápida y sencilla</p>
+    </header>
+
+    <nav>
+        <a href="{{url_for('contacto')}}">Contacto</a>
+    </nav>
+
+    <main>
+
+        <section class="bienvenida">
+            <h2>Bienvenido</h2>
+            <p>
+                Organiza tus tutorías, registra horarios, controla la asistencia
+                y mantén toda la información en un solo lugar.
+            </p>
+        </section>
+
+        <section class="tarjetas">
+
+            <div class="card">
+                <h3> Horarios</h3>
+                <p>Consulta y organiza las tutorías disponibles.</p>
+                <a href="{{url_for('listar_horarios')}}"><button> Ver horarios</button></a> 
+            </div>
+
+            <div class="card">
+                <h3> Profesores</h3>
+                <p>Administra los docentes y sus materias.</p>
+                <a href="{{url_for('listar_profesores')}}"><button>  Ver profesores</button></a>
+            </div>
+
+            <div class="card">
+                <h3> Estudiantes</h3>
+                <p>Gestiona los alumnos inscriptos.</p>
+                <a href="{{url_for('listar_estudiantes')}}"><button>  Ver estudiantes</button></a>
+            </div>
+
+        </section>
+
+
+
+
+
+
+        
+    <section class="formulario" style="display: flex; gap: 100px; flex-wrap: wrap; ">
+            <!-- Formulario 1: Solicitar Tutoría -->
+            <div style="flex: 1; min-width: 280px;">
+                <h2>Solicitar una Tutoría</h2>
+                <form id="form-tutoria">
+                    <label>Nombre del docente</label>
+                    <input type="text" id="nombre" placeholder="Ingrese su nombre" required>
+
+                    <label>Espacio curricular</label>
+                    <select id="materia" required>
+                        <option value="Matemática">Matemática</option>
+                        <option value="Lengua">Lengua</option>
+                        <option value="Historia">Historia</option>
+                        <option value="Programación">Programación</option>
+                    </select>
+
+                    <label>Horario de entrada</label>
+                    <input type="time" id="fecha" required>
+
+                    <button type="submit">Reservar Tutoría</button>
+                </form>
+            </div>
+    </section>
+
+    <!-- Script Único y Limpio -->
+    <script>
+        // Formulario de tutorías
+        document.getElementById('form-tutoria').addEventListener('submit', function(event) {
+            event.preventDefault();
+            const nuevaSolicitud = {
+                id: Date.now(),
+                tipo: 'Tutoría',
+                nombre: document.getElementById('nombre').value,
+                materia: document.getElementById('materia').value,
+                detalle: document.getElementById('fecha').value
+            };
+            let solicitudes = JSON.parse(localStorage.getItem('solicitudes_tutorias')) || [];
+            solicitudes.push(nuevaSolicitud);
+            localStorage.setItem('solicitudes_tutorias', JSON.stringify(solicitudes));
+            this.reset();
+            alert('¡Solicitud de tutoría enviada con éxito!');
+        });
+
+    </script>
+
+
+
+
+
+    </main>
+
+    <footer>
+        <p>© 2026 Organizador de Tutorías</p>
+    </footer>
+
+</body>
+</html>
